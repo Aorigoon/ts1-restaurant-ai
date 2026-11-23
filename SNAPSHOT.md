@@ -46,17 +46,19 @@ Notes:
   the same Kaggle account, out of scope here.
 
 ## Checkpoints + footage — Drive (muhammedakbar291@gmail.com)
-Folder: `TS1 snapshot` (created 23 Nov 2026). Uploads verified by size.
-- `ts1-checkpoints-run5-run4.zip` (~607 MB): run-5 checkpoints (best.pt ep13
+Folder: `TS1 snapshot` (created 23 Nov 2026) —
+https://drive.google.com/drive/folders/1dJyn8npVk1u9PIeyOV6ShC-Hsexywpd4
+All three uploads verified byte-exact by size, 23 Nov 2026.
+- `ts1-checkpoints-run5-run4.zip` — 630,337,274 B: run-5 checkpoints (best.pt ep13
   + ep1/3/5/7/9/11/13 + final.pt + history.json, 544 MB) + run4-ep9/best.pt
   (63 MB). Best model: run 5 best.pt — val mAP@0.5 0.5232 @ ep13
   (person 0.5058, chair 0.3857, table 0.6781); live wide-view recall ~5%.
-- `ts1-reports-footage.zip` (~354 MB): footage-test/ (retest reports, demo
+- `ts1-reports-footage.zip` — 368,662,945 B (817 files): footage-test/ (retest reports, demo
   frames, eval clips — EVAL ONLY, never training data) + test_footage/ (4
   mp4s + SOURCES.md) + run3/run5 sidecars (contact sheets, teacher-check,
   oid-sample, TableMate annotation jsons, manifests, upload logs) + run6
   aug-samples + smoke log/manifest.
-- `ts1-frames-full.zip` (~505 MB): full local `run5-data/frames/` (2,702
+- `ts1-frames-full.zip` — 524,552,324 B (2,747 files): full local `run5-data/frames/` (2,702
   jpgs, 15 streams) — superset of the 2,613-frame Kaggle tar (extra: BL
   crops + un-thinned frames). Included so nothing local-only is lost.
 
