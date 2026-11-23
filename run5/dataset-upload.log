@@ -1,0 +1,6 @@
+Skipping folder: extra_images; use '--dir-mode' to upload folders
+Skipping folder: merged_annotations; use '--dir-mode' to upload folders
+Starting upload for file manifest.json
+  0%|          | 0.00/7.98k [00:00<?, ?B/s]100%|██████████| 7.98k/7.98k [00:00<00:00, 14.0kB/s]100%|██████████| 7.98k/7.98k [00:01<00:00, 7.39kB/s]
+Upload successful: manifest.json (8KB)
+Your private Dataset is being created. Please check progress at https://www.kaggle.com/datasets/zainislamicstudio/ts1-run5-data

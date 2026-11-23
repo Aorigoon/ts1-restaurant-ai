@@ -1,0 +1,466 @@
+{
+ "abhirams-table-occupancy": {
+  "Person": {
+   "coco_id": 1,
+   "reason": "person"
+  },
+  "Table": {
+   "coco_id": 67,
+   "reason": "dining table"
+  }
+ },
+ "athas-meja-occupancy": {
+  "meja_terisi": {
+   "coco_id": 67,
+   "reason": "Indonesian: meja=table, terisi=occupied -> occupied table"
+  },
+  "meja_bersih": {
+   "coco_id": 67,
+   "reason": "Indonesian: meja=table, bersih=clean -> clean table"
+  },
+  "meja_kotor": {
+   "coco_id": 67,
+   "reason": "Indonesian: meja=table, kotor=dirty -> dirty table"
+  }
+ },
+ "cafeteria-labelling": {
+  "Person": {
+   "coco_id": 1,
+   "reason": "person"
+  }
+ },
+ "cctv-coffee-shop": {
+  "chair": {
+   "coco_id": 62,
+   "reason": "chair"
+  },
+  "dining table": {
+   "coco_id": 67,
+   "reason": "dining table"
+  }
+ },
+ "chaitanya-occupancy": {
+  "Vacant": {
+   "coco_id": 67,
+   "reason": "EYE-CHECKED: boxes surround empty TABLES (per-table occupancy, README agrees)"
+  },
+  "Occupied": {
+   "coco_id": 67,
+   "reason": "EYE-CHECKED: boxes surround TABLES with diners (per-table occupancy, README agrees)"
+  }
+ },
+ "datasetvision-restaurant": {
+  "customer": {
+   "coco_id": 1,
+   "reason": "person (diner)"
+  },
+  "staff": {
+   "coco_id": 1,
+   "reason": "person (staff)"
+  },
+  "table": {
+   "coco_id": 67,
+   "reason": "dining table"
+  },
+  "chair": {
+   "coco_id": 62,
+   "reason": "chair"
+  }
+ },
+ "headgear-restaurant-tables": {
+  "Table": {
+   "coco_id": 67,
+   "reason": "dining table"
+  }
+ },
+ "hotel-common-areas-restaurant": {
+  "Dining Chairs": {
+   "coco_id": 62,
+   "reason": "chair (dining)"
+  },
+  "Outdoor Dining Chair": {
+   "coco_id": 62,
+   "reason": "chair (outdoor dining)"
+  },
+  "Accent Chairs": {
+   "coco_id": 62,
+   "reason": "chair (armchair-style seat)"
+  },
+  "Barstool": {
+   "coco_id": 62,
+   "reason": "chair (bar stool is a seat; eye-checked: tall stools at bar)"
+  },
+  "Bench": {
+   "coco_id": null,
+   "reason": "DROP: long multi-seat banquette/bench rows, not individual chairs; collector's chair-family count excludes Bench (eye-checked)"
+  },
+  "Dining Tables": {
+   "coco_id": 67,
+   "reason": "dining table"
+  },
+  "Outdoor Dining Table": {
+   "coco_id": 67,
+   "reason": "dining table (outdoor)"
+  },
+  "End - Side Tables": {
+   "coco_id": null,
+   "reason": "DROP: small side cabinet/accent table, not a dining table (eye-checked)"
+  },
+  "Rugs": {
+   "coco_id": null,
+   "reason": "DROP: decor, not person/chair/table"
+  },
+  "Hanging picture frames": {
+   "coco_id": null,
+   "reason": "DROP: decor, not person/chair/table"
+  },
+  "Artificial Plants": {
+   "coco_id": null,
+   "reason": "DROP: decor, not person/chair/table"
+  },
+  "Table Lamps": {
+   "coco_id": null,
+   "reason": "DROP: decor, not person/chair/table"
+  }
+ },
+ "insper-restaurant-tables": {
+  "table": {
+   "coco_id": 67,
+   "reason": "dining table"
+  },
+  "people": {
+   "coco_id": 1,
+   "reason": "person"
+  },
+  "QR code": {
+   "coco_id": null,
+   "reason": "DROP: QR code, not person/chair/table"
+  },
+  "cup": {
+   "coco_id": null,
+   "reason": "DROP: tableware, not person/chair/table"
+  },
+  "glass": {
+   "coco_id": null,
+   "reason": "DROP: tableware, not person/chair/table"
+  },
+  "plate of food": {
+   "coco_id": null,
+   "reason": "DROP: food/tableware, not person/chair/table"
+  },
+  "mobile": {
+   "coco_id": null,
+   "reason": "DROP: phone, not person/chair/table"
+  },
+  "bowl of food": {
+   "coco_id": null,
+   "reason": "DROP: food/tableware, not person/chair/table"
+  },
+  "spoon": {
+   "coco_id": null,
+   "reason": "DROP: cutlery, not person/chair/table"
+  },
+  "bag with straw": {
+   "coco_id": null,
+   "reason": "DROP: bag, not person/chair/table"
+  },
+  "menu": {
+   "coco_id": null,
+   "reason": "DROP: menu, not person/chair/table"
+  },
+  "chopstick": {
+   "coco_id": null,
+   "reason": "DROP: cutlery, not person/chair/table"
+  },
+  "bag": {
+   "coco_id": null,
+   "reason": "DROP: bag, not person/chair/table"
+  },
+  "knife": {
+   "coco_id": null,
+   "reason": "DROP: cutlery, not person/chair/table"
+  },
+  "napkin": {
+   "coco_id": null,
+   "reason": "DROP: tableware, not person/chair/table"
+  },
+  "tray of food": {
+   "coco_id": null,
+   "reason": "DROP: tray/food, not person/chair/table"
+  },
+  "vase with flower": {
+   "coco_id": null,
+   "reason": "DROP: decor, not person/chair/table"
+  },
+  "bottle": {
+   "coco_id": null,
+   "reason": "DROP: bottle, not person/chair/table"
+  }
+ },
+ "jade-dining-tables": {
+  "Dining-Tables": {
+   "coco_id": 67,
+   "reason": "dining table (home dining rooms, supplementary diversity)"
+  }
+ },
+ "jazzel-detect-seats": {
+  "kursi": {
+   "coco_id": 62,
+   "reason": "Indonesian: kursi=chair"
+  },
+  "meja": {
+   "coco_id": 67,
+   "reason": "Indonesian: meja=table"
+  },
+  "orang": {
+   "coco_id": 1,
+   "reason": "Indonesian: orang=person"
+  }
+ },
+ "littos-seat-detection": {
+  "Empty": {
+   "coco_id": 62,
+   "reason": "EYE-CHECKED: box surrounds a single empty plastic CHAIR (seat occupancy)"
+  },
+  "Occupied": {
+   "coco_id": 62,
+   "reason": "EYE-CHECKED: occupied seat; box includes the seated occupant (seat occupancy, only 24 boxes)"
+  }
+ },
+ "louis-table-tissue": {
+  "Empty": {
+   "coco_id": 67,
+   "reason": "EYE-CHECKED: box surrounds an empty TABLE setting incl. its chairs (per-table occupancy, README agrees)"
+  },
+  "Occupied": {
+   "coco_id": 67,
+   "reason": "per-table occupancy (README; Singapore hawker choping concept)"
+  },
+  "Tissue Packet - vdataset louis-vd3t4": {
+   "coco_id": null,
+   "reason": "DROP: tissue packet marker, not person/chair/table (1 box)"
+  }
+ },
+ "mudassir-table-detection": {
+  "empty_table": {
+   "coco_id": 67,
+   "reason": "empty table"
+  },
+  "occupied_table": {
+   "coco_id": 67,
+   "reason": "occupied table"
+  }
+ },
+ "namak-mandi-dining": {
+  "not_occupied": {
+   "coco_id": 67,
+   "reason": "EYE-CHECKED: box surrounds an unoccupied TABLE + benches"
+  },
+  "clean": {
+   "coco_id": 67,
+   "reason": "EYE-CHECKED: box tightly on a clean TABLE surface"
+  },
+  "not_clean": {
+   "coco_id": 67,
+   "reason": "EYE-CHECKED: box surrounds a dirty TABLE with diners"
+  },
+  "occupied": {
+   "coco_id": 67,
+   "reason": "EYE-CHECKED: box surrounds an occupied TABLE with diners"
+  }
+ },
+ "oid-v7-table": {
+  "table": {
+   "coco_id": 67,
+   "reason": "OID Table class -> dining table"
+  },
+  "kitchen_dining_table": {
+   "coco_id": 67,
+   "reason": "OID Kitchen & dining room table class -> dining table (NOTE: actual COCO name is 'kitchen_dining_table', not 'kitchen_dining')"
+  },
+  "chair": {
+   "coco_id": 62,
+   "reason": "OID Chair class -> chair"
+  },
+  "person": {
+   "coco_id": 1,
+   "reason": "OID Person class -> person"
+  }
+ },
+ "restarant-restaurant": {
+  "person": {
+   "coco_id": 1,
+   "reason": "person"
+  },
+  "food": {
+   "coco_id": null,
+   "reason": "DROP: food, not person/chair/table"
+  }
+ },
+ "restsurv-restaurant-surveillance": {
+  "human": {
+   "coco_id": 1,
+   "reason": "person"
+  }
+ },
+ "riricva-canteen": {
+  "tables": {
+   "coco_id": 67,
+   "reason": "occupied tables (overhead canteen view)"
+  },
+  "empty tables": {
+   "coco_id": 67,
+   "reason": "empty tables (overhead canteen view)"
+  }
+ },
+ "saurabh-canteen-occupancy": {
+  "vacant": {
+   "coco_id": 62,
+   "reason": "EYE-CHECKED: boxes surround individual empty CHAIRS (seat occupancy)"
+  },
+  "occupied": {
+   "coco_id": 62,
+   "reason": "EYE-CHECKED: occupied seat; box includes the seated person (seat occupancy)"
+  }
+ },
+ "sfu-bqterrace": {
+  "dining_table": {
+   "coco_id": 67,
+   "reason": "dining table"
+  },
+  "chair": {
+   "coco_id": 62,
+   "reason": "chair"
+  },
+  "person": {
+   "coco_id": 1,
+   "reason": "person"
+  },
+  "umbrella": {
+   "coco_id": null,
+   "reason": "DROP: umbrella, not person/chair/table"
+  },
+  "bicycle": {
+   "coco_id": null,
+   "reason": "DROP: bicycle, not person/chair/table"
+  }
+ },
+ "shi-so-canteen": {
+  "Empty-Seat": {
+   "coco_id": 62,
+   "reason": "empty seat -> chair"
+  },
+  "Queuing": {
+   "coco_id": 1,
+   "reason": "person: eye-check confirms Queuing boxes ARE tight person boxes (people standing in queues); dataset README recommends mapping to person. Flipped by coordinator 21 Nov."
+  },
+  "Tray": {
+   "coco_id": null,
+   "reason": "DROP: tray, not person/chair/table"
+  },
+  "Leftover_plate-drink": {
+   "coco_id": null,
+   "reason": "DROP: leftover plate/drink, not person/chair/table"
+  }
+ },
+ "sua-seat-detection": {
+  "seat": {
+   "coco_id": 62,
+   "reason": "seat -> chair"
+  }
+ },
+ "testmlher-restaurant": {
+  "Customer": {
+   "coco_id": 1,
+   "reason": "person (customer)"
+  },
+  "Staff": {
+   "coco_id": 1,
+   "reason": "person (staff)"
+  }
+ },
+ "varun-table-detection": {
+  "unoccupied-clean": {
+   "coco_id": 67,
+   "reason": "EYE-CHECKED: box surrounds an unoccupied clean TABLE (booth)"
+  },
+  "occupied": {
+   "coco_id": 67,
+   "reason": "occupied table (per-table occupancy)"
+  },
+  "unoccupied-dirty": {
+   "coco_id": 67,
+   "reason": "unoccupied dirty table (per-table occupancy)"
+  }
+ },
+ "vijay-seat-detection": {
+  "empty": {
+   "coco_id": 62,
+   "reason": "EYE-CHECKED: boxes surround individual empty plastic CHAIRS"
+  },
+  "occupied_seat": {
+   "coco_id": 62,
+   "reason": "EYE-CHECKED: occupied seat; box includes the seated person"
+  }
+ },
+ "xthza-restaurant-model": {
+  "person": {
+   "coco_id": 1,
+   "reason": "person"
+  },
+  "mesa": {
+   "coco_id": 67,
+   "reason": "Spanish: mesa=table"
+  },
+  "mesa_limpia": {
+   "coco_id": 67,
+   "reason": "Spanish: mesa_limpia=clean table"
+  },
+  "mesa_sucia": {
+   "coco_id": 67,
+   "reason": "Spanish: mesa_sucia=dirty table"
+  }
+ },
+ "zd5q8-restaurant": {
+  "customer": {
+   "coco_id": 1,
+   "reason": "person (customer)"
+  },
+  "waiter": {
+   "coco_id": 1,
+   "reason": "person (waiter)"
+  },
+  "dish": {
+   "coco_id": null,
+   "reason": "DROP: dish/food, not person/chair/table"
+  }
+ },
+ "_excluded_datasets": {
+  "hawker-standing": "EXCLUDE ENTIRELY: its only class is standing-people; boxes cover ONLY standing/walking people while seated diners (the majority) are unannotated (verified by collector by drawing boxes on a busy frame). Merging into person would teach 'person = standing only' and poison seated-person detection. Frames remain available for teacher re-labelling."
+ },
+ "_meta": {
+  "target_classes": {
+   "1": "person",
+   "62": "chair",
+   "67": "dining table"
+  },
+  "coco_id_null_means": "DROP this category at merge (do not emit boxes)",
+  "built": "2026-11-21",
+  "source_scan": "all _annotations.coco.json under datasets/ (28 datasets + OID); counts verified against dataset-stats.json (11,222 imgs / 112,897 boxes) and OID README (10,824 imgs / 95,024 boxes) \u2014 exact match",
+  "expected_merged_counts": {
+   "images_in": 21792,
+   "images_kept": 21534,
+   "boxes_person": 50529,
+   "boxes_chair": 56876,
+   "boxes_table": 88541,
+   "note": "Recomputed 21 Nov after shi-so Queuing->person flip; excludes hawker-standing."
+  },
+  "notes": [
+   "OID category name is 'kitchen_dining_table' in the COCO JSONs (task brief said 'kitchen_dining').",
+   "shi-so-canteen Queuing is DROPPED per task rule, but eye-check confirms the boxes are tight person boxes; flipping that one entry to coco_id 1 adds 1,772 person boxes.",
+   "hotel-common-areas-restaurant Bench and End - Side Tables are DROPPED (judgment calls, eye-checked): Bench = long multi-seat banquette rows; End-Side Tables = small side cabinets, not dining tables.",
+   "Occupied/Vacant/Empty semantics are per-dataset and were eye-checked on 2 sample images each for chaitanya (table), littos (seat), louis (table), saurabh (seat), namak-mandi (table), varun (table), vijay (seat).",
+   "Occupied-seat boxes in littos/saurabh/vijay include the seated person inside the seat box."
+  ]
+ }
+}

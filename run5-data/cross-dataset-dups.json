@@ -1,0 +1,11 @@
+{
+ "images_checked": 11369,
+ "exact_cross_dataset_pairs": [],
+ "near_cross_dataset_pairs_hamming_le2": [],
+ "summary": {
+  "exact_pairs": 0,
+  "near_pairs": 0,
+  "datasets_with_exact_overlap": [],
+  "datasets_with_near_overlap": []
+ }
+}

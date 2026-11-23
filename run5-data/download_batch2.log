@@ -1,0 +1,170 @@
+[06:58:57] START busy-empty-seats (testdataset-zmsiq/dataset_busy_empty v8)
+export ready, downloading zip
+redirect -> https://storage.googleapis.com/roboflow-platform-regional-exports/CMBnU2GEVq7rdgtYi5dw/O8L7jV9XCKBxkbT5rTLa/8/coco.zip?X...
+saved /home/hatch/workspace/restaurant-ai/run5-data/.download-stage/busy-empty-seats/dataset_busy_empty-8-coco.zip (453323371 bytes)
+[07:02:11] DONE busy-empty-seats
+/dev/mapper/rv  150G  101G   50G  67% /home/hatch
+[07:02:11] START irish-restaurant (2024-2ndsem-irish-leann-mediamar-3a/restaurant-djom9 v1)
+export ready, downloading zip
+redirect -> https://storage.googleapis.com/roboflow-platform-regional-exports/mWUFCU5kkrOGEwzNRjQWdn2YqiU2/ryNOiwnmzKjAUzx3NyIs/1/co...
+saved /home/hatch/workspace/restaurant-ai/run5-data/.download-stage/irish-restaurant/restaurant-djom9-1-coco.zip (5449017 bytes)
+[07:02:28] DONE irish-restaurant
+/dev/mapper/rv  150G  101G   50G  68% /home/hatch
+[07:02:28] START zd5q8-restaurant (restaurant-zd5q8/restaurant-hluy9 v14)
+export ready, downloading zip
+redirect -> https://storage.googleapis.com/roboflow-platform-regional-exports/v0kVf0eXtMSB0SUwCjgHYbtTBht1/axXsAGvDWjc1JGZjZ8Ac/14/c...
+saved /home/hatch/workspace/restaurant-ai/run5-data/.download-stage/zd5q8-restaurant/restaurant-hluy9-14-coco.zip (20921176 bytes)
+[07:03:01] DONE zd5q8-restaurant
+/dev/mapper/rv  150G  100G   50G  67% /home/hatch
+[07:03:01] START testmlher-restaurant (test-mlher/restaurant-xdxm2 v3)
+export ready, downloading zip
+redirect -> https://storage.googleapis.com/roboflow-platform-regional-exports/8VbDUrjevGZlC7xeslpXI06smtm1/B9zFmTiaKGFqxc4Sy3Vq/3/co...
+saved /home/hatch/workspace/restaurant-ai/run5-data/.download-stage/testmlher-restaurant/restaurant-xdxm2-3-coco.zip (255982971 bytes)
+[07:08:18] DONE testmlher-restaurant
+/dev/mapper/rv  150G  101G   50G  67% /home/hatch
+[07:08:18] START riricva-canteen (riricva/canteen-9xwww v1)
+export progress: 0
+export ready, downloading zip
+redirect -> https://storage.googleapis.com/roboflow-platform-regional-exports/jimYSXyXiQNMZSKX28SbRwMrIuc2/5mwLaLOscF6BNJ5RGiQ5/1/co...
+saved /home/hatch/workspace/restaurant-ai/run5-data/.download-stage/riricva-canteen/canteen-9xwww-1-coco.zip (6582693 bytes)
+[07:08:34] DONE riricva-canteen
+/dev/mapper/rv  150G  101G   50G  67% /home/hatch
+[07:08:34] START jade-dining-tables (jade-arwen/dining-tables v2)
+export progress: 0
+export ready, downloading zip
+redirect -> https://storage.googleapis.com/roboflow-platform-regional-exports/W27vK1785uNgk3H5r9yHtV0Ztq92/8iC1a3R6NSiaD6aNbvAZ/2/co...
+saved /home/hatch/workspace/restaurant-ai/run5-data/.download-stage/jade-dining-tables/dining-tables-2-coco.zip (5012387 bytes)
+[07:08:51] DONE jade-dining-tables
+/dev/mapper/rv  150G  101G   50G  67% /home/hatch
+[07:08:51] START cctv-coffee-shop (cctv-jv9xz/coffee-shop-location-decision-e32i0 v5)
+export progress: 0
+export ready, downloading zip
+redirect -> https://storage.googleapis.com/roboflow-platform-regional-exports/DznvorNCidVPwM4UZvgmvYNIyIf2/zmzj10NYXqOCfzBRynf6/5/co...
+saved /home/hatch/workspace/restaurant-ai/run5-data/.download-stage/cctv-coffee-shop/coffee-shop-location-decision-e32i0-5-coco.zip (15216553 bytes)
+[07:09:25] DONE cctv-coffee-shop
+/dev/mapper/rv  150G  101G   50G  68% /home/hatch
+[07:09:25] START hawker-standing (hawker/hawker-etfy5 v3)
+export progress: 0
+export ready, downloading zip
+redirect -> https://storage.googleapis.com/roboflow-platform-regional-exports/YliCxrcqGmNjajlVWJrKTmjzaow2/AmnFDiLrry8dYPlyP5sW/3/co...
+saved /home/hatch/workspace/restaurant-ai/run5-data/.download-stage/hawker-standing/hawker-etfy5-3-coco.zip (405951434 bytes)
+[07:22:08] DONE hawker-standing
+/dev/mapper/rv  150G  102G   49G  68% /home/hatch
+[07:22:08] START aaa-chair-person (aaa-wst3z/chair-person-b2kg8 v2)
+export ready, downloading zip
+redirect -> https://storage.googleapis.com/roboflow-platform-regional-exports/9UJaGa0i3ySbLWRrOw88uz7ZIzX2/I0HCnyCk2lJUCRLOBOjo/2/co...
+saved /home/hatch/workspace/restaurant-ai/run5-data/.download-stage/aaa-chair-person/chair-person-b2kg8-2-coco.zip (50971288 bytes)
+[07:23:11] DONE aaa-chair-person
+/dev/mapper/rv  150G  102G   49G  68% /home/hatch
+[07:23:11] START teste-person-chair (teste-gxtgx/person-chair v1)
+export ready, downloading zip
+redirect -> https://storage.googleapis.com/roboflow-platform-regional-exports/trYqkCiltS6UHMiR58z4/SJVgzc54fYeCTWLyU1L3/1/coco.zip?X...
+saved /home/hatch/workspace/restaurant-ai/run5-data/.download-stage/teste-person-chair/person-chair-1-coco.zip (41953282 bytes)
+[07:23:37] DONE teste-person-chair
+/dev/mapper/rv  150G  101G   49G  68% /home/hatch
+[07:23:37] START datasetvision-restaurant (datasetvision/restaurant-inference v1)
+export ready, downloading zip
+redirect -> https://storage.googleapis.com/roboflow-platform-regional-exports/XEXV0w1WWnSe3sVVlHWv3YYNieq1/15RyvXkSalcxpmpzpmfh/1/co...
+saved /home/hatch/workspace/restaurant-ai/run5-data/.download-stage/datasetvision-restaurant/restaurant-inference-1-coco.zip (27024562 bytes)
+[07:24:03] DONE datasetvision-restaurant
+/dev/mapper/rv  150G  101G   49G  68% /home/hatch
+[07:24:03] START vic-9classes (vic-bukru/yolov8_9classes v19)
+export progress: 0
+export ready, downloading zip
+redirect -> https://storage.googleapis.com/roboflow-platform-regional-exports/ErfqmCAeFkVYAHbsswRqt1suO9C2/hFUGbAOp73ZpXkhrPUqN/19/c...
+saved /home/hatch/workspace/restaurant-ai/run5-data/.download-stage/vic-9classes/yolov8_9classes-19-coco.zip (64685201 bytes)
+[07:24:49] DONE vic-9classes
+/dev/mapper/rv  150G  101G   49G  68% /home/hatch
+[07:24:49] START furniture-rooms (new-workspace-8gocr/furniture-wldhk v1)
+export ready, downloading zip
+Traceback (most recent call last):
+  File "/home/hatch/workspace/custom-connectors/custom.roboflow/bin/roboflow_api.py", line 207, in <module>
+    main(sys.argv)
+  File "/home/hatch/workspace/custom-connectors/custom.roboflow/bin/roboflow_api.py", line 201, in main
+    cmd_download(argv[2], argv[3], argv[4], argv[5], argv[6])
+  File "/home/hatch/workspace/custom-connectors/custom.roboflow/bin/roboflow_api.py", line 185, in cmd_download
+    _poll_export(
+  File "/home/hatch/workspace/custom-connectors/custom.roboflow/bin/roboflow_api.py", line 155, in _poll_export
+    _download_file(link, out_path, authenticated=False)
+  File "/home/hatch/workspace/custom-connectors/custom.roboflow/bin/roboflow_api.py", line 66, in _download_file
+    with opener.open(req, timeout=300) as resp:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 515, in open
+    response = self._open(req, data)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 532, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 1392, in https_open
+    return self.do_open(http.client.HTTPSConnection, req,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 1348, in do_open
+    r = h.getresponse()
+        ^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/http/client.py", line 1457, in getresponse
+    response.begin()
+  File "/usr/lib/python3.12/http/client.py", line 336, in begin
+    version, status, reason = self._read_status()
+                              ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/http/client.py", line 305, in _read_status
+    raise RemoteDisconnected("Remote end closed connection without"
+http.client.RemoteDisconnected: Remote end closed connection without response
+[07:24:51] FAILED furniture-rooms rc=1
+/dev/mapper/rv  150G  101G   49G  68% /home/hatch
+[07:24:51] START mbstakehome-chair-occupancy (mbstakehome/chair-occupancy v2)
+export ready, downloading zip
+redirect -> https://storage.googleapis.com/roboflow-platform-regional-exports/1QHxJfmJeuMyHBZgwKWJsjgwCnj1/k07Qvz6VreClyKY2q8QF/2/co...
+saved /home/hatch/workspace/restaurant-ai/run5-data/.download-stage/mbstakehome-chair-occupancy/chair-occupancy-2-coco.zip (4979189 bytes)
+[07:24:59] DONE mbstakehome-chair-occupancy
+/dev/mapper/rv  150G  101G   49G  68% /home/hatch
+[07:24:59] START restarant-restaurant (restarant/restaurant-smlmu v2)
+export ready, downloading zip
+Traceback (most recent call last):
+  File "/home/hatch/workspace/custom-connectors/custom.roboflow/bin/roboflow_api.py", line 66, in _download_file
+    with opener.open(req, timeout=300) as resp:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 521, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 630, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 559, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 302: Found
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/custom-connectors/custom.roboflow/bin/roboflow_api.py", line 207, in <module>
+    main(sys.argv)
+  File "/home/hatch/workspace/custom-connectors/custom.roboflow/bin/roboflow_api.py", line 201, in main
+    cmd_download(argv[2], argv[3], argv[4], argv[5], argv[6])
+  File "/home/hatch/workspace/custom-connectors/custom.roboflow/bin/roboflow_api.py", line 185, in cmd_download
+    _poll_export(
+  File "/home/hatch/workspace/custom-connectors/custom.roboflow/bin/roboflow_api.py", line 155, in _poll_export
+    _download_file(link, out_path, authenticated=False)
+  File "/home/hatch/workspace/custom-connectors/custom.roboflow/bin/roboflow_api.py", line 87, in _download_file
+    body = e.read().decode("utf-8", "replace")[:500]
+           ^^^^^^^^
+  File "/usr/lib/python3.12/tempfile.py", line 638, in func_wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/http/client.py", line 500, in read
+    s = self._safe_read(self.length)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/http/client.py", line 650, in _safe_read
+    raise IncompleteRead(data, amt - len(data))
+http.client.IncompleteRead: IncompleteRead(0 bytes read, 901 more expected)
+[07:25:01] FAILED restarant-restaurant rc=1
+/dev/mapper/rv  150G  101G   49G  68% /home/hatch
+[07:25:01] ALL BATCH 2 DONE

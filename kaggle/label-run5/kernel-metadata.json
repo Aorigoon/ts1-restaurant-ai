@@ -1,0 +1,1 @@
+{"code_file": "label.ipynb", "dataset_sources": ["zainislamicstudio/ts1-run5-raw-frames"], "enable_gpu": true, "enable_internet": true, "id": "zainislamicstudio/ts1-run5-teacher-labels-grounding-dino", "is_private": true, "kernel_type": "notebook", "language": "python", "title": "TS1 run5 teacher labels (Grounding DINO)"}

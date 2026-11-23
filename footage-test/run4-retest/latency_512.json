@@ -1,0 +1,14 @@
+{
+  "pytorch_forward_ms": {
+    "mean_ms": 388.0,
+    "median_ms": 397.3,
+    "min_ms": 218.1,
+    "max_ms": 1016.4
+  },
+  "pytorch_end_to_end_ms": {
+    "mean_ms": 401.3,
+    "median_ms": 391.6,
+    "min_ms": 299.3,
+    "max_ms": 704.3
+  }
+}

@@ -1,0 +1,339 @@
+{
+ "abhirams-table-occupancy": {
+  "images_in": 60,
+  "images_kept": 60,
+  "boxes": {
+   "1": 677,
+   "67": 578
+  },
+  "splits": {
+   "test": 5,
+   "train": 55,
+   "valid": 0
+  }
+ },
+ "athas-meja-occupancy": {
+  "images_in": 1897,
+  "images_kept": 1897,
+  "boxes": {
+   "67": 14467
+  },
+  "splits": {
+   "test": 152,
+   "train": 1613,
+   "valid": 132
+  }
+ },
+ "cafeteria-labelling": {
+  "images_in": 133,
+  "images_kept": 133,
+  "boxes": {
+   "1": 969
+  },
+  "splits": {
+   "test": 12,
+   "train": 93,
+   "valid": 28
+  }
+ },
+ "cctv-coffee-shop": {
+  "images_in": 164,
+  "images_kept": 164,
+  "boxes": {
+   "62": 1733,
+   "67": 603
+  },
+  "splits": {
+   "test": 6,
+   "train": 150,
+   "valid": 8
+  }
+ },
+ "chaitanya-occupancy": {
+  "images_in": 268,
+  "images_kept": 268,
+  "boxes": {
+   "67": 3375
+  },
+  "splits": {
+   "test": 105,
+   "train": 146,
+   "valid": 17
+  }
+ },
+ "datasetvision-restaurant": {
+  "images_in": 269,
+  "images_kept": 269,
+  "boxes": {
+   "1": 1477,
+   "67": 495,
+   "62": 1016
+  },
+  "splits": {
+   "test": 34,
+   "train": 195,
+   "valid": 40
+  }
+ },
+ "headgear-restaurant-tables": {
+  "images_in": 917,
+  "images_kept": 917,
+  "boxes": {
+   "67": 1713
+  },
+  "splits": {
+   "test": 27,
+   "train": 836,
+   "valid": 54
+  }
+ },
+ "hotel-common-areas-restaurant": {
+  "images_in": 1454,
+  "images_kept": 1450,
+  "boxes": {
+   "62": 12526,
+   "67": 4481
+  },
+  "splits": {
+   "train": 1454
+  }
+ },
+ "insper-restaurant-tables": {
+  "images_in": 105,
+  "images_kept": 105,
+  "boxes": {
+   "67": 898,
+   "1": 532
+  },
+  "splits": {
+   "test": 20,
+   "train": 76,
+   "valid": 9
+  }
+ },
+ "jade-dining-tables": {
+  "images_in": 105,
+  "images_kept": 105,
+  "boxes": {
+   "67": 122
+  },
+  "splits": {
+   "test": 26,
+   "train": 49,
+   "valid": 30
+  }
+ },
+ "jazzel-detect-seats": {
+  "images_in": 452,
+  "images_kept": 452,
+  "boxes": {
+   "62": 6183,
+   "67": 2994,
+   "1": 2800
+  },
+  "splits": {
+   "train": 452
+  }
+ },
+ "littos-seat-detection": {
+  "images_in": 509,
+  "images_kept": 509,
+  "boxes": {
+   "62": 513
+  },
+  "splits": {
+   "test": 19,
+   "train": 452,
+   "valid": 38
+  }
+ },
+ "louis-table-tissue": {
+  "images_in": 325,
+  "images_kept": 324,
+  "boxes": {
+   "67": 1459
+  },
+  "splits": {
+   "test": 9,
+   "train": 284,
+   "valid": 32
+  }
+ },
+ "mudassir-table-detection": {
+  "images_in": 13,
+  "images_kept": 13,
+  "boxes": {
+   "67": 161
+  },
+  "splits": {
+   "test": 4,
+   "train": 8,
+   "valid": 1
+  }
+ },
+ "namak-mandi-dining": {
+  "images_in": 300,
+  "images_kept": 300,
+  "boxes": {
+   "67": 2396
+  },
+  "splits": {
+   "train": 300
+  }
+ },
+ "oid-v7-table": {
+  "images_in": 10824,
+  "images_kept": 10824,
+  "boxes": {
+   "1": 19633,
+   "67": 43232,
+   "62": 32159
+  },
+  "splits": {
+   "train": 10226,
+   "validation": 598
+  }
+ },
+ "restarant-restaurant": {
+  "images_in": 282,
+  "images_kept": 282,
+  "boxes": {
+   "1": 4990
+  },
+  "splits": {
+   "train": 282
+  }
+ },
+ "restsurv-restaurant-surveillance": {
+  "images_in": 43,
+  "images_kept": 43,
+  "boxes": {
+   "1": 740
+  },
+  "splits": {
+   "test": 4,
+   "train": 32,
+   "valid": 7
+  }
+ },
+ "riricva-canteen": {
+  "images_in": 59,
+  "images_kept": 59,
+  "boxes": {
+   "67": 3623
+  },
+  "splits": {
+   "test": 2,
+   "train": 52,
+   "valid": 5
+  }
+ },
+ "saurabh-canteen-occupancy": {
+  "images_in": 47,
+  "images_kept": 47,
+  "boxes": {
+   "62": 333
+  },
+  "splits": {
+   "test": 1,
+   "train": 45,
+   "valid": 1
+  }
+ },
+ "sfu-bqterrace": {
+  "images_in": 13,
+  "images_kept": 13,
+  "boxes": {
+   "67": 20,
+   "62": 69,
+   "1": 133
+  },
+  "splits": {
+   "train": 13
+  }
+ },
+ "shi-so-canteen": {
+  "images_in": 846,
+  "images_kept": 593,
+  "boxes": {
+   "1": 1772,
+   "62": 923
+  },
+  "splits": {
+   "test": 85,
+   "train": 600,
+   "valid": 161
+  }
+ },
+ "sua-seat-detection": {
+  "images_in": 337,
+  "images_kept": 337,
+  "boxes": {
+   "62": 399
+  },
+  "splits": {
+   "train": 337
+  }
+ },
+ "testmlher-restaurant": {
+  "images_in": 853,
+  "images_kept": 853,
+  "boxes": {
+   "1": 14779
+  },
+  "splits": {
+   "test": 29,
+   "train": 817,
+   "valid": 7
+  }
+ },
+ "varun-table-detection": {
+  "images_in": 1279,
+  "images_kept": 1279,
+  "boxes": {
+   "67": 7844
+  },
+  "splits": {
+   "test": 322,
+   "train": 877,
+   "valid": 80
+  }
+ },
+ "vijay-seat-detection": {
+  "images_in": 100,
+  "images_kept": 100,
+  "boxes": {
+   "62": 1022
+  },
+  "splits": {
+   "test": 22,
+   "train": 69,
+   "valid": 9
+  }
+ },
+ "xthza-restaurant-model": {
+  "images_in": 10,
+  "images_kept": 10,
+  "boxes": {
+   "1": 81,
+   "67": 80
+  },
+  "splits": {
+   "test": 4,
+   "train": 5,
+   "valid": 1
+  }
+ },
+ "zd5q8-restaurant": {
+  "images_in": 128,
+  "images_kept": 128,
+  "boxes": {
+   "1": 1946
+  },
+  "splits": {
+   "test": 12,
+   "train": 103,
+   "valid": 13
+  }
+ }
+}

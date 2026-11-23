@@ -1,0 +1,74 @@
+{
+ "frames": 2613,
+ "per_stream": {
+  "bankerohan": {
+   "frames": 307,
+   "boxes": 14743
+  },
+  "banyan": {
+   "frames": 53,
+   "boxes": 5775
+  },
+  "beachbar": {
+   "frames": 110,
+   "boxes": 7520
+  },
+  "elbo": {
+   "frames": 20,
+   "boxes": 578
+  },
+  "foodhaus_bl": {
+   "frames": 226,
+   "boxes": 28872
+  },
+  "hogs": {
+   "frames": 180,
+   "boxes": 18072
+  },
+  "lodis": {
+   "frames": 179,
+   "boxes": 3395
+  },
+  "marunuma": {
+   "frames": 28,
+   "boxes": 3478
+  },
+  "nepal": {
+   "frames": 63,
+   "boxes": 1737
+  },
+  "nostress": {
+   "frames": 115,
+   "boxes": 4114
+  },
+  "schooner": {
+   "frames": 128,
+   "boxes": 8554
+  },
+  "sharkys": {
+   "frames": 95,
+   "boxes": 6183
+  },
+  "sisig": {
+   "frames": 322,
+   "boxes": 12327
+  },
+  "snooks": {
+   "frames": 64,
+   "boxes": 3554
+  },
+  "supladoz": {
+   "frames": 723,
+   "boxes": 55292
+  }
+ },
+ "per_class": {
+  "67": 53031,
+  "62": 71509,
+  "1": 49654
+ },
+ "sliced_frames": 466,
+ "elapsed_min": 91.0,
+ "total_boxes": 174194,
+ "mean_pass_s": 0.69
+}

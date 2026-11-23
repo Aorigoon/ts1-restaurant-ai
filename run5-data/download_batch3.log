@@ -1,0 +1,34 @@
+[07:26:34] START aso-tables (aso-msljs/tables-svu8g v1)
+export ready, downloading zip
+redirect -> https://storage.googleapis.com/roboflow-platform-regional-exports/DzweUPjPELgCvlorggzhiiuPfI43/DGRaUyADCcnhAL1egX2B/1/co...
+saved /home/hatch/workspace/restaurant-ai/run5-data/.download-stage/aso-tables/tables-svu8g-1-coco.zip (52842386 bytes)
+[07:27:23] DONE aso-tables
+/dev/mapper/rv  150G  101G   49G  68% /home/hatch
+[07:27:24] START mudassir-table-detection (mudassirs-workspace-kenwy/restaurant-table-detection-cvbm0 v2)
+export progress: 0
+export ready, downloading zip
+redirect -> https://storage.googleapis.com/roboflow-platform-regional-exports/yas9sxNSk5NXfcdtpnjNGRhH5AB3/4su2X4huqGh9LZElzalo/2/co...
+saved /home/hatch/workspace/restaurant-ai/run5-data/.download-stage/mudassir-table-detection/restaurant-table-detection-cvbm0-2-coco.zip (10136092 bytes)
+[07:27:43] DONE mudassir-table-detection
+/dev/mapper/rv  150G  101G   49G  68% /home/hatch
+[07:27:43] START vijay-seat-detection (vijays-workspace-k0urs/seat-detection-u8zdc v6)
+export ready, downloading zip
+redirect -> https://storage.googleapis.com/roboflow-platform-regional-exports/ab3N10bP6yVYgUl6afMYYRCGf5u1/Xpa6wkfqO35kDKZgh2yF/6/co...
+saved /home/hatch/workspace/restaurant-ai/run5-data/.download-stage/vijay-seat-detection/seat-detection-u8zdc-6-coco.zip (19946554 bytes)
+[07:28:03] DONE vijay-seat-detection
+/dev/mapper/rv  150G  101G   49G  68% /home/hatch
+[07:28:03] START sua-seat-detection (sua-pqhrg/seat-detection-txp2l v1)
+export progress: 0
+export ready, downloading zip
+redirect -> https://storage.googleapis.com/roboflow-platform-regional-exports/m8Ed7L07b8RcywoTTlGUUriliuA3/kGMuH7QiuQUic5WhODf5/1/co...
+saved /home/hatch/workspace/restaurant-ai/run5-data/.download-stage/sua-seat-detection/seat-detection-txp2l-1-coco.zip (13169569 bytes)
+[07:28:28] DONE sua-seat-detection
+/dev/mapper/rv  150G  101G   49G  68% /home/hatch
+[07:28:28] START dining-room-smcna (object-detection-smcna/dining-room-5o6ks v3)
+export progress: 0
+export ready, downloading zip
+redirect -> https://storage.googleapis.com/roboflow-platform-regional-exports/JjsdKIyo3RVtCr9YQIW1snOvgo63/Pi943B1rstAJ0BswWyhA/3/co...
+saved /home/hatch/workspace/restaurant-ai/run5-data/.download-stage/dining-room-smcna/dining-room-5o6ks-3-coco.zip (5205299 bytes)
+[07:28:46] DONE dining-room-smcna
+/dev/mapper/rv  150G  101G   49G  68% /home/hatch
+[07:28:46] ALL BATCH 3 DONE

@@ -1,0 +1,60 @@
+[07:31:16] START pranav-tables (pranav-k-uufms/my-first-project-gcouo v3)
+export ready, downloading zip
+redirect -> https://storage.googleapis.com/roboflow-platform-regional-exports/e5R0LuUYC6hkaVFxKUvzBY3GHhr2/6S7RvjxmVXm85BCFiZJC/3/co...
+saved /home/hatch/workspace/restaurant-ai/run5-data/.download-stage/pranav-tables/my-first-project-gcouo-3-coco.zip (1375332 bytes)
+[07:31:20] DONE pranav-tables
+/dev/mapper/rv  150G  101G   49G  68% /home/hatch
+[07:31:20] START xthza-restaurant-model (restaurant-xthza/restaurant-model v1)
+export ready, downloading zip
+redirect -> https://storage.googleapis.com/roboflow-platform-regional-exports/EZdYLTvpUCS961dkr23Nzv4MtdD2/9W1jHRSAzVBKqOpsX6o9/1/co...
+saved /home/hatch/workspace/restaurant-ai/run5-data/.download-stage/xthza-restaurant-model/restaurant-model-1-coco.zip (5554964 bytes)
+[07:31:25] DONE xthza-restaurant-model
+/dev/mapper/rv  150G  101G   49G  68% /home/hatch
+[07:31:25] START studies-clean-messy-table (studies-zoot6/yolo-3pqrf v2)
+export ready, downloading zip
+Traceback (most recent call last):
+  File "/home/hatch/workspace/custom-connectors/custom.roboflow/bin/roboflow_api.py", line 66, in _download_file
+    with opener.open(req, timeout=300) as resp:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 521, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 630, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 559, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 302: Found
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/custom-connectors/custom.roboflow/bin/roboflow_api.py", line 207, in <module>
+    main(sys.argv)
+  File "/home/hatch/workspace/custom-connectors/custom.roboflow/bin/roboflow_api.py", line 201, in main
+    cmd_download(argv[2], argv[3], argv[4], argv[5], argv[6])
+  File "/home/hatch/workspace/custom-connectors/custom.roboflow/bin/roboflow_api.py", line 185, in cmd_download
+    _poll_export(
+  File "/home/hatch/workspace/custom-connectors/custom.roboflow/bin/roboflow_api.py", line 155, in _poll_export
+    _download_file(link, out_path, authenticated=False)
+  File "/home/hatch/workspace/custom-connectors/custom.roboflow/bin/roboflow_api.py", line 87, in _download_file
+    body = e.read().decode("utf-8", "replace")[:500]
+           ^^^^^^^^
+  File "/usr/lib/python3.12/tempfile.py", line 638, in func_wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/http/client.py", line 500, in read
+    s = self._safe_read(self.length)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/http/client.py", line 650, in _safe_read
+    raise IncompleteRead(data, amt - len(data))
+http.client.IncompleteRead: IncompleteRead(0 bytes read, 901 more expected)
+[07:31:27] FAILED studies-clean-messy-table rc=1
+/dev/mapper/rv  150G  101G   49G  68% /home/hatch
+[07:31:27] ALL BATCH 4 DONE

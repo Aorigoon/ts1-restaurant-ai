@@ -1,0 +1,1 @@
+{"code_file": "train.ipynb", "dataset_sources": ["awsaf49/coco-2017-dataset", "zainislamicstudio/ts1-run3-data", "zainislamicstudio/ts1-train-py-xla"], "enable_gpu": false, "enable_internet": true, "enable_tpu": true, "id": "zainislamicstudio/ts1-run3-tpu-full-run", "is_private": true, "kernel_type": "notebook", "language": "python", "title": "TS1 run3 TPU full run"}

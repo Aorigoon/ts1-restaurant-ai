@@ -1,0 +1,374 @@
+[
+  {
+    "name": "abhirams-table-occupancy",
+    "source": "https://universe.roboflow.com/abhirams-workspace-ati4y/table-occupancy-qomhy",
+    "license": "CC BY 4.0",
+    "images": 60,
+    "boxes": {
+      "Person": 677,
+      "Table": 578
+    },
+    "total_boxes": 1255,
+    "mb": 3.3
+  },
+  {
+    "name": "athas-meja-occupancy",
+    "source": "https://universe.roboflow.com/athas-workspace-69fws/my-first-project-qw06r",
+    "license": "CC BY 4.0",
+    "images": 1897,
+    "boxes": {
+      "meja_bersih": 4749,
+      "meja_terisi": 8547,
+      "meja_kotor": 1171
+    },
+    "total_boxes": 14467,
+    "mb": 65.2
+  },
+  {
+    "name": "cafeteria-labelling",
+    "source": "https://universe.roboflow.com/mohamed-idris-en14x/cafeteria-labelling",
+    "license": "CC BY 4.0",
+    "images": 133,
+    "boxes": {
+      "Person": 969
+    },
+    "total_boxes": 969,
+    "mb": 10.2
+  },
+  {
+    "name": "cctv-coffee-shop",
+    "source": "https://universe.roboflow.com/cctv-jv9xz/coffee-shop-location-decision-e32i0",
+    "license": "CC BY 4.0",
+    "images": 164,
+    "boxes": {
+      "chair": 1733,
+      "dining table": 603
+    },
+    "total_boxes": 2336,
+    "mb": 12.5
+  },
+  {
+    "name": "chaitanya-occupancy",
+    "source": "https://universe.roboflow.com/chaitanyapersonal/occupancy-he5t4",
+    "license": "CC BY 4.0",
+    "images": 268,
+    "boxes": {
+      "Vacant": 1913,
+      "Occupied": 1462
+    },
+    "total_boxes": 3375,
+    "mb": 13.3
+  },
+  {
+    "name": "datasetvision-restaurant",
+    "source": "https://universe.roboflow.com/datasetvision/restaurant-inference",
+    "license": "CC BY 4.0",
+    "images": 269,
+    "boxes": {
+      "customer": 1238,
+      "staff": 239,
+      "table": 495,
+      "chair": 1016
+    },
+    "total_boxes": 2988,
+    "mb": 19.1
+  },
+  {
+    "name": "hawker-standing",
+    "source": "https://universe.roboflow.com/hawker/hawker-etfy5",
+    "license": "CC BY 4.0",
+    "images": 254,
+    "boxes": {
+      "standing-people": 2970
+    },
+    "total_boxes": 2970,
+    "mb": 87.2
+  },
+  {
+    "name": "headgear-restaurant-tables",
+    "source": "https://universe.roboflow.com/headgear/restaurant-tables-1dchv",
+    "license": "CC BY 4.0",
+    "images": 917,
+    "boxes": {
+      "Table": 1713
+    },
+    "total_boxes": 1713,
+    "mb": 65.0
+  },
+  {
+    "name": "hotel-common-areas-restaurant",
+    "source": "https://universe.roboflow.com/hotel-common-areas-main/restaurant-w7qfp",
+    "license": "CC BY 4.0",
+    "images": 1454,
+    "boxes": {
+      "Outdoor Dining Chair": 3530,
+      "Outdoor Dining Table": 1161,
+      "Rugs": 235,
+      "Dining Chairs": 7508,
+      "Dining Tables": 3320,
+      "Hanging picture frames": 1805,
+      "Artificial Plants": 1426,
+      "Bench": 953,
+      "Barstool": 1276,
+      "End - Side Tables": 146,
+      "Table Lamps": 267,
+      "Accent Chairs": 212
+    },
+    "total_boxes": 21839,
+    "mb": 286.0
+  },
+  {
+    "name": "insper-restaurant-tables",
+    "source": "https://universe.roboflow.com/insper-erh3j/restaurant-tables-ymr9k",
+    "license": "CC BY 4.0",
+    "images": 105,
+    "boxes": {
+      "cup": 47,
+      "table": 898,
+      "glass": 40,
+      "QR code": 249,
+      "people": 532,
+      "plate of food": 85,
+      "mobile": 80,
+      "bowl of food": 41,
+      "spoon": 19,
+      "bag with straw": 40,
+      "menu": 4,
+      "chopstick": 16,
+      "bag": 28,
+      "knife": 1,
+      "napkin": 1,
+      "tray of food": 3,
+      "vase with flower": 2,
+      "bottle": 1
+    },
+    "total_boxes": 2087,
+    "mb": 7.3
+  },
+  {
+    "name": "jade-dining-tables",
+    "source": "https://universe.roboflow.com/jade-arwen/dining-tables",
+    "license": "CC BY 4.0",
+    "images": 105,
+    "boxes": {
+      "Dining-Tables": 122
+    },
+    "total_boxes": 122,
+    "mb": 3.7
+  },
+  {
+    "name": "jazzel-detect-seats",
+    "source": "https://universe.roboflow.com/jazzeltestingcafe/detect-seats",
+    "license": "CC BY 4.0",
+    "images": 452,
+    "boxes": {
+      "kursi": 6183,
+      "meja": 2994,
+      "orang": 2800
+    },
+    "total_boxes": 11977,
+    "mb": 45.4
+  },
+  {
+    "name": "littos-seat-detection",
+    "source": "https://universe.roboflow.com/littos-workspace/seat-detection-mazum",
+    "license": "CC BY 4.0",
+    "images": 509,
+    "boxes": {
+      "Empty": 489,
+      "Occupied": 24
+    },
+    "total_boxes": 513,
+    "mb": 15.4
+  },
+  {
+    "name": "louis-table-tissue",
+    "source": "https://universe.roboflow.com/louis-vd3t4/table-tissue",
+    "license": "CC BY 4.0",
+    "images": 325,
+    "boxes": {
+      "Empty": 663,
+      "Occupied": 796,
+      "Tissue Packet - vdataset louis-vd3t4": 1
+    },
+    "total_boxes": 1460,
+    "mb": 22.7
+  },
+  {
+    "name": "mudassir-table-detection",
+    "source": "https://universe.roboflow.com/mudassirs-workspace-kenwy/restaurant-table-detection-cvbm0",
+    "license": "CC BY 4.0",
+    "images": 13,
+    "boxes": {
+      "empty_table": 103,
+      "occupied_table": 58
+    },
+    "total_boxes": 161,
+    "mb": 2.1
+  },
+  {
+    "name": "namak-mandi-dining",
+    "source": "https://universe.roboflow.com/wateen-telecom-oipno/namak_mandi_dining",
+    "license": "CC BY 4.0",
+    "images": 300,
+    "boxes": {
+      "not_occupied": 1013,
+      "clean": 915,
+      "not_clean": 282,
+      "occupied": 186
+    },
+    "total_boxes": 2396,
+    "mb": 39.3
+  },
+  {
+    "name": "restarant-restaurant",
+    "source": "https://universe.roboflow.com/restarant/restaurant-smlmu",
+    "license": "CC BY 4.0",
+    "images": 282,
+    "boxes": {
+      "person": 4990,
+      "food": 1803
+    },
+    "total_boxes": 6793,
+    "mb": 28.2
+  },
+  {
+    "name": "restsurv-restaurant-surveillance",
+    "source": "https://universe.roboflow.com/restsurv/restaurant-surveillance",
+    "license": "CC BY 4.0",
+    "images": 43,
+    "boxes": {
+      "human": 740
+    },
+    "total_boxes": 740,
+    "mb": 3.9
+  },
+  {
+    "name": "riricva-canteen",
+    "source": "https://universe.roboflow.com/riricva/canteen-9xwww",
+    "license": "CC BY 4.0",
+    "images": 59,
+    "boxes": {
+      "tables": 2112,
+      "empty tables": 1511
+    },
+    "total_boxes": 3623,
+    "mb": 6.7
+  },
+  {
+    "name": "saurabh-canteen-occupancy",
+    "source": "https://universe.roboflow.com/saurabh-khegg/canteen-aruv9",
+    "license": "CC BY 4.0",
+    "images": 47,
+    "boxes": {
+      "vacant": 274,
+      "occupied": 59
+    },
+    "total_boxes": 333,
+    "mb": 2.1
+  },
+  {
+    "name": "sfu-bqterrace",
+    "source": "SFU-HW-Objects-v1 (DOI 10.17632/hwm673bv4m.1); video+labels mirror dash.edgesuite.net/WAVE/3GPP/AIML/ReferenceDataSets/SFU-HW-Objects/ (BQTerrace sequence)",
+    "license": "CC BY 4.0",
+    "images": 13,
+    "boxes": {
+      "dining_table": 20,
+      "chair": 69,
+      "umbrella": 26,
+      "person": 133,
+      "bicycle": 9
+    },
+    "total_boxes": 257,
+    "mb": 1.3
+  },
+  {
+    "name": "shi-so-canteen",
+    "source": "https://universe.roboflow.com/shi-so-m5u4b/canteen-02b1z",
+    "license": "CC BY 4.0",
+    "images": 846,
+    "boxes": {
+      "Queuing": 1772,
+      "Tray": 951,
+      "Empty-Seat": 923,
+      "Leftover_plate-drink": 274
+    },
+    "total_boxes": 3920,
+    "mb": 60.0
+  },
+  {
+    "name": "sua-seat-detection",
+    "source": "https://universe.roboflow.com/sua-pqhrg/seat-detection-txp2l",
+    "license": "CC BY 4.0",
+    "images": 337,
+    "boxes": {
+      "seat": 399
+    },
+    "total_boxes": 399,
+    "mb": 13.2
+  },
+  {
+    "name": "testmlher-restaurant",
+    "source": "https://universe.roboflow.com/test-mlher/restaurant-xdxm2",
+    "license": "CC BY 4.0",
+    "images": 853,
+    "boxes": {
+      "Staff": 1206,
+      "Customer": 13573
+    },
+    "total_boxes": 14779,
+    "mb": 110.7
+  },
+  {
+    "name": "varun-table-detection",
+    "source": "https://universe.roboflow.com/varun-qlsfy/table-detection-gomjy",
+    "license": "CC BY 4.0",
+    "images": 1279,
+    "boxes": {
+      "unoccupied-clean": 3901,
+      "occupied": 2856,
+      "unoccupied-dirty": 1087
+    },
+    "total_boxes": 7844,
+    "mb": 91.0
+  },
+  {
+    "name": "vijay-seat-detection",
+    "source": "https://universe.roboflow.com/vijays-workspace-k0urs/seat-detection-u8zdc",
+    "license": "CC BY 4.0",
+    "images": 100,
+    "boxes": {
+      "occupied_seat": 194,
+      "empty": 828
+    },
+    "total_boxes": 1022,
+    "mb": 8.1
+  },
+  {
+    "name": "xthza-restaurant-model",
+    "source": "https://universe.roboflow.com/restaurant-xthza/restaurant-model",
+    "license": "CC BY 4.0",
+    "images": 10,
+    "boxes": {
+      "person": 81,
+      "mesa_limpia": 34,
+      "mesa": 42,
+      "mesa_sucia": 4
+    },
+    "total_boxes": 161,
+    "mb": 0.6
+  },
+  {
+    "name": "zd5q8-restaurant",
+    "source": "https://universe.roboflow.com/restaurant-zd5q8/restaurant-hluy9",
+    "license": "CC BY 4.0",
+    "images": 128,
+    "boxes": {
+      "customer": 1707,
+      "waiter": 239,
+      "dish": 452
+    },
+    "total_boxes": 2398,
+    "mb": 8.7
+  }
+]

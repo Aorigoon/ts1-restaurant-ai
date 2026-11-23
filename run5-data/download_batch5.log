@@ -1,0 +1,11 @@
+[08:00:19] START vaiddoorya-restaurant-monitoring (vaiddoorya/restaurant-monitoring-taf6z v1)
+HTTP 404 polling export: {"error":{"message":"Unsupported request. `GET /vaiddoorya/restaurant-monitoring-taf6z/1/coco` does not exist or cannot be loaded due to missing permissions.","type":"GraphMethodException","hint":"You can see your active workspace by issuing a GET request to `/` with your `api_key`."}}
+[08:00:20] FAILED vaiddoorya-restaurant-monitoring rc=1
+/dev/mapper/rv  150G  102G   49G  68% /home/hatch
+[08:00:20] START restsurv-restaurant-surveillance (restsurv/restaurant-surveillance v1)
+export ready, downloading zip
+redirect -> https://storage.googleapis.com/roboflow-platform-regional-exports/i0y7sExbbfgsOWuhlZoaLPIrQno1/JL7b58rrQuC9SysFCP9m/1/co...
+saved /home/hatch/workspace/restaurant-ai/run5-data/.download-stage/restsurv-restaurant-surveillance/restaurant-surveillance-1-coco.zip (23815645 bytes)
+[08:00:30] DONE restsurv-restaurant-surveillance
+/dev/mapper/rv  150G  102G   49G  68% /home/hatch
+[08:00:30] ALL BATCH 5 DONE

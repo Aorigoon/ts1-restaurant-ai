@@ -1,0 +1,1 @@
+{"code_file": "train.ipynb", "dataset_sources": ["awsaf49/coco-2017-dataset", "zainislamicstudio/ts1-run5-data", "zainislamicstudio/ts1-train-py-xla"], "enable_gpu": true, "enable_internet": true, "enable_tpu": false, "id": "zainislamicstudio/ts1-run5-gpu-14-epochs", "is_private": true, "kernel_type": "notebook", "language": "python", "title": "TS1 run5 GPU 14 epochs"}

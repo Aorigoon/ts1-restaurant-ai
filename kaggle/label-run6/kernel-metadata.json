@@ -1,0 +1,14 @@
+{
+ "code_file": "label.ipynb",
+ "dataset_sources": [
+  "zainislamicstudio/ts1-run5-raw-frames"
+ ],
+ "enable_gpu": false,
+ "enable_tpu": true,
+ "enable_internet": true,
+ "id": "zainislamicstudio/ts1-run6-teacher-labels-sliced",
+ "is_private": true,
+ "kernel_type": "notebook",
+ "language": "python",
+ "title": "TS1 run6 teacher labels sliced"
+}

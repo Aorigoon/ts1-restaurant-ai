@@ -1,0 +1,14 @@
+[2026-11-22 09:16:18 PKT] SMOKE-MONITOR START (pid 15735) — every 15 min, max 16 checks (~4h)
+[2026-11-22 09:16:29 PKT] check #1 rc=0 :: zainislamicstudio/ts1-run6-tpu-smoke-grounding-dino-on-xla has status "KernelWorkerStatus.QUEUED"
+[2026-11-22 09:31:34 PKT] check #2 rc=0 :: zainislamicstudio/ts1-run6-tpu-smoke-grounding-dino-on-xla has status "KernelWorkerStatus.QUEUED"
+[2026-11-22 09:46:38 PKT] check #3 rc=0 :: zainislamicstudio/ts1-run6-tpu-smoke-grounding-dino-on-xla has status "KernelWorkerStatus.QUEUED"
+[2026-11-23 11:11:00 PKT] SMOKE-MONITOR START (pid 9401) — every 15 min, max 16 checks (~4h)
+[2026-11-23 11:11:13 PKT] check #1 rc=0 :: zainislamicstudio/ts1-run6-tpu-smoke-grounding-dino-on-xla has status "KernelWorkerStatus.QUEUED"
+[2026-11-23 11:26:22 PKT] check #2 rc=0 :: zainislamicstudio/ts1-run6-tpu-smoke-grounding-dino-on-xla has status "KernelWorkerStatus.QUEUED"
+[2026-11-23 11:41:25 PKT] check #3 rc=0 :: zainislamicstudio/ts1-run6-tpu-smoke-grounding-dino-on-xla has status "KernelWorkerStatus.QUEUED"
+[2026-11-23 11:56:32 PKT] check #4 rc=0 :: zainislamicstudio/ts1-run6-tpu-smoke-grounding-dino-on-xla has status "KernelWorkerStatus.QUEUED"
+[2026-11-23 12:11:34 PKT] check #5 rc=0 :: zainislamicstudio/ts1-run6-tpu-smoke-grounding-dino-on-xla has status "KernelWorkerStatus.QUEUED"
+[2026-11-23 12:26:41 PKT] check #6 rc=0 :: zainislamicstudio/ts1-run6-tpu-smoke-grounding-dino-on-xla has status "KernelWorkerStatus.QUEUED"
+[2026-11-23 12:41:43 PKT] check #7 rc=0 :: zainislamicstudio/ts1-run6-tpu-smoke-grounding-dino-on-xla has status "KernelWorkerStatus.QUEUED"
+[2026-11-23 15:57:34 PKT] SMOKE-MONITOR START (pid 23765) — every 15 min, max 16 checks (~4h)
+[2026-11-23 15:57:35 PKT] check #1 rc=0 :: zainislamicstudio/ts1-run6-tpu-smoke-grounding-dino-on-xla has status "KernelWorkerStatus.QUEUED"

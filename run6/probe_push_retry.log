@@ -1,0 +1,22 @@
+[2026-11-22 12:51:26 PKT] PROBE PUSH RETRY START (pid 13553) attempt every 20 min, max ~12h
+[2026-11-22 12:51:26 PKT] PROBE PUSH RETRY START (pid 13553) attempt every 20 min, max ~12h
+[2026-11-22 12:51:28 PKT] attempt #1 rc=0 :: Kernel push error: Maximum batch TPU session count of 1 reached.
+[2026-11-22 12:51:28 PKT] attempt #1 rc=0 :: Kernel push error: Maximum batch TPU session count of 1 reached.
+[2026-11-22 13:11:30 PKT] attempt #2 rc=0 :: Kernel push error: Maximum batch TPU session count of 1 reached.
+[2026-11-22 13:11:30 PKT] attempt #2 rc=0 :: Kernel push error: Maximum batch TPU session count of 1 reached.
+[2026-11-22 13:17:52 PKT] PROBE PUSH RETRY START (pid 1946) attempt every 20 min, max ~12h
+[2026-11-22 13:17:52 PKT] PROBE PUSH RETRY START (pid 1946) attempt every 20 min, max ~12h
+[2026-11-22 13:17:55 PKT] attempt #1 rc=0 :: Kernel push error: Maximum batch TPU session count of 1 reached.
+[2026-11-22 13:17:55 PKT] attempt #1 rc=0 :: Kernel push error: Maximum batch TPU session count of 1 reached.
+[2026-11-22 13:37:57 PKT] attempt #2 rc=0 :: Kernel push error: Maximum batch TPU session count of 1 reached.
+[2026-11-22 13:37:57 PKT] attempt #2 rc=0 :: Kernel push error: Maximum batch TPU session count of 1 reached.
+[2026-11-22 13:57:59 PKT] attempt #3 rc=0 :: Kernel push error: Maximum batch TPU session count of 1 reached.
+[2026-11-22 13:57:59 PKT] attempt #3 rc=0 :: Kernel push error: Maximum batch TPU session count of 1 reached.
+[2026-11-22 14:18:01 PKT] attempt #4 rc=0 :: Kernel push error: Maximum batch TPU session count of 1 reached.
+[2026-11-22 14:18:01 PKT] attempt #4 rc=0 :: Kernel push error: Maximum batch TPU session count of 1 reached.
+[2026-11-22 14:38:03 PKT] attempt #5 rc=0 :: Kernel push error: Maximum batch TPU session count of 1 reached.
+[2026-11-22 14:38:03 PKT] attempt #5 rc=0 :: Kernel push error: Maximum batch TPU session count of 1 reached.
+[2026-11-23 11:11:00 PKT] PROBE PUSH RETRY START (pid 9402) attempt every 20 min, max ~12h
+[2026-11-23 11:11:12 PKT] attempt #1 rc=0 :: Kernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/zainislamicstudio/ts1-run6-tpu-training-probe
+[2026-11-23 11:11:13 PKT] PROBE PUSHED — launching monitor
+[2026-11-23 11:11:13 PKT] monitor pid 9439 — retry loop DONE
